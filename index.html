@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transfigurative Therapies | Nick Cicchella L.M.T.</title>
+    <meta name="description" content="Guided by the body's ingenious design to deliver bold change through gentle touch. Shiatsu Shin Tai, Massage, Reiki, and Sound Therapy by Nick Cicchella.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Raleway:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <svg class="preloader-mandala" viewBox="0 0 200 200" width="120" height="120">
+            <circle cx="100" cy="100" r="60" fill="none" stroke="var(--gold)" stroke-width="0.5" opacity="0.4"/>
+            <circle cx="100" cy="100" r="40" fill="none" stroke="var(--gold)" stroke-width="0.5" opacity="0.6"/>
+            <circle cx="100" cy="100" r="20" fill="none" stroke="var(--gold)" stroke-width="0.5" opacity="0.8"/>
+            <polygon points="100,40 110,90 100,80 90,90" fill="var(--gold)" opacity="0.6" class="spin-petal"/>
+        </svg>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">Transfigurative</span>
+                <span class="logo-sub">Therapies</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#philosophy">Philosophy</a></li>
+                <li><a href="#modalities">Modalities</a></li>
+                <li><a href="#sound">Sound Healing</a></li>
+                <li><a href="#pricing">Sessions</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="nav-cta">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="mandala-hero-wrap">
+                <svg class="mandala-hero" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Central star -->
+                    <g class="mandala-core" transform="translate(400,400)">
+                        <!-- Outer blue flame wisps -->
+                        <g class="mandala-flames">
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(30)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(60)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(90)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(120)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(150)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(180)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(210)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(240)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(270)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(300)"/>
+                            <path d="M0,-320 Q20,-280 0,-260 Q-20,-280 0,-320Z" fill="none" stroke="rgba(100,180,220,0.4)" stroke-width="1.5" transform="rotate(330)"/>
+                        </g>
+                        <!-- Outer ring of decorative curls -->
+                        <g class="mandala-curls">
+                            <circle cx="0" cy="0" r="250" fill="none" stroke="rgba(180,160,120,0.15)" stroke-width="0.5"/>
+                            <circle cx="0" cy="0" r="248" fill="none" stroke="rgba(180,160,120,0.08)" stroke-width="0.5"/>
+                        </g>
+                        <!-- Green pointed leaves layer -->
+                        <g class="mandala-leaves">
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(30)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(60)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(90)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(120)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(150)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(180)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(210)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(240)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(270)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(300)"/>
+                            <polygon points="0,-240 30,-160 0,-180 -30,-160" fill="rgba(40,100,50,0.6)" stroke="rgba(60,130,60,0.4)" stroke-width="0.5" transform="rotate(330)"/>
+                        </g>
+                        <!-- Orange/coral circle -->
+                        <circle cx="0" cy="0" r="150" fill="rgba(180,80,40,0.15)" stroke="rgba(200,100,50,0.3)" stroke-width="1"/>
+                        <!-- Red compass points -->
+                        <g class="mandala-compass">
+                            <polygon points="0,-180 15,-80 0,-100 -15,-80" fill="rgba(180,40,40,0.4)" stroke="rgba(200,60,50,0.3)" stroke-width="0.5"/>
+                            <polygon points="0,-180 15,-80 0,-100 -15,-80" fill="rgba(180,40,40,0.4)" stroke="rgba(200,60,50,0.3)" stroke-width="0.5" transform="rotate(90)"/>
+                            <polygon points="0,-180 15,-80 0,-100 -15,-80" fill="rgba(180,40,40,0.4)" stroke="rgba(200,60,50,0.3)" stroke-width="0.5" transform="rotate(180)"/>
+                            <polygon points="0,-180 15,-80 0,-100 -15,-80" fill="rgba(180,40,40,0.4)" stroke="rgba(200,60,50,0.3)" stroke-width="0.5" transform="rotate(270)"/>
+                        </g>
+                        <!-- Yellow star of david -->
+                        <g class="mandala-star">
+                            <polygon points="0,-100 87,50 -87,50" fill="none" stroke="rgba(220,180,50,0.5)" stroke-width="1.5"/>
+                            <polygon points="0,100 87,-50 -87,-50" fill="none" stroke="rgba(220,180,50,0.5)" stroke-width="1.5"/>
+                        </g>
+                        <!-- Inner golden glow -->
+                        <circle cx="0" cy="0" r="60" fill="rgba(220,180,50,0.08)" stroke="rgba(220,180,50,0.3)" stroke-width="1"/>
+                        <!-- Center star -->
+                        <polygon points="0,-30 8,-8 30,-10 12,6 18,30 0,16 -18,30 -12,6 -30,-10 -8,-8" fill="rgba(255,220,100,0.3)" stroke="rgba(220,180,50,0.5)" stroke-width="0.5"/>
+                        <!-- Very center dot -->
+                        <circle cx="0" cy="0" r="5" fill="rgba(255,240,180,0.6)"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-tag">Nick Cicchella L.M.T. &middot; MA 100658</p>
+            <h1 class="hero-title">
+                <span class="hero-line hero-line-1">Bold Change</span>
+                <span class="hero-line hero-line-2">Through</span>
+                <span class="hero-line hero-line-3">Gentle Touch</span>
+            </h1>
+            <p class="hero-sub">Guided by the body's ingenious design, we address pain at the source&mdash;not the symptom. We are here to assist the body's natural process of healing.</p>
+            <div class="hero-actions">
+                <a href="#modalities" class="btn btn-primary">Explore Modalities</a>
+                <a href="#contact" class="btn btn-ghost">Book a Session</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="section section-philosophy" id="philosophy">
+        <div class="container">
+            <div class="philosophy-grid">
+                <div class="philosophy-text">
+                    <span class="section-tag">Philosophy</span>
+                    <h2 class="section-title">The Body Knows<br>How to Heal</h2>
+                    <p class="philosophy-body">Guided by the body's ingenious design to deliver bold change through gentle touch, we address pain at the source, not the symptom. Every session begins with deep listening&mdash;to the fascia, the energy systems, the subtle language your body speaks when given the space to be heard.</p>
+                    <p class="philosophy-body">Through years of study across modalities and continents, from the treatment rooms of Florida to the mountains of Nepal, one truth has remained constant: the body already carries the blueprint for its own restoration. Our role is simply to remove what stands in the way.</p>
+                </div>
+                <div class="philosophy-visual">
+                    <div class="philosophy-img-wrap">
+                        <img src="Screenshot_20250323_233037_Instagram.jpg" alt="Nick Cicchella performing Reiki healing" loading="lazy">
+                    </div>
+                    <div class="mandala-corner">
+                        <svg viewBox="0 0 200 200" class="mandala-small">
+                            <g transform="translate(100,100)">
+                                <circle cx="0" cy="0" r="80" fill="none" stroke="rgba(180,160,100,0.2)" stroke-width="0.5"/>
+                                <polygon points="0,-70 10,-30 0,-40 -10,-30" fill="rgba(40,100,50,0.3)"/>
+                                <polygon points="0,-70 10,-30 0,-40 -10,-30" fill="rgba(40,100,50,0.3)" transform="rotate(60)"/>
+                                <polygon points="0,-70 10,-30 0,-40 -10,-30" fill="rgba(40,100,50,0.3)" transform="rotate(120)"/>
+                                <polygon points="0,-70 10,-30 0,-40 -10,-30" fill="rgba(40,100,50,0.3)" transform="rotate(180)"/>
+                                <polygon points="0,-70 10,-30 0,-40 -10,-30" fill="rgba(40,100,50,0.3)" transform="rotate(240)"/>
+                                <polygon points="0,-70 10,-30 0,-40 -10,-30" fill="rgba(40,100,50,0.3)" transform="rotate(300)"/>
+                                <circle cx="0" cy="0" r="15" fill="rgba(220,180,50,0.15)" stroke="rgba(220,180,50,0.3)" stroke-width="0.5"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modalities -->
+    <section class="section section-modalities" id="modalities">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Modalities</span>
+                <h2 class="section-title">Ancient Wisdom,<br>Embodied Practice</h2>
+            </div>
+
+            <!-- Shiatsu Shin Tai -->
+            <div class="modality-card" id="shiatsu">
+                <div class="modality-img">
+                    <img src="Screenshot_20240102_163329_Gallery.jpg" alt="Nick performing Shiatsu Shin Tai bodywork" loading="lazy">
+                    <div class="modality-img-overlay"></div>
+                </div>
+                <div class="modality-content">
+                    <div class="modality-number">01</div>
+                    <h3 class="modality-title">Shiatsu Shin Tai</h3>
+                    <p class="modality-subtitle">Corrective Bodywork</p>
+                    <p class="modality-desc">With Shiatsu Shin Tai, we find root causes of issues faced by clients. This modality is special because of its ability to work on the fascia including in and around the vertebrae of the spine.</p>
+                    <p class="modality-desc">From correcting a short leg, short arm, rotation or torsion in the pelvis, to intestinal massage and psoas release, this through-the-clothing modality provides longer lasting results than traditional massage. Mostly gentle touch to stimulate the fascia layer of tissue, it can bring unexpected and immense relief.</p>
+                    <div class="modality-meta">
+                        <span class="modality-duration">75 Minutes</span>
+                        <span class="modality-divider">/</span>
+                        <span class="modality-price">$200</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Massage -->
+            <div class="modality-card modality-card-reverse">
+                <div class="modality-img">
+                    <img src="instasize_250513192650.jpg" alt="Therapeutic massage session" loading="lazy">
+                    <div class="modality-img-overlay"></div>
+                </div>
+                <div class="modality-content">
+                    <div class="modality-number">02</div>
+                    <h3 class="modality-title">Massage</h3>
+                    <p class="modality-subtitle">Relaxation &middot; Deep Tissue &middot; Therapeutic</p>
+                    <p class="modality-desc">As therapeutic touch, intuition and knowledge of the body collide, massages by Nicholas renew, soothe and recalibrate. Each session is intuitively tailored&mdash;blending relaxation, deep tissue, and therapeutic techniques as your body calls for them.</p>
+                    <div class="modality-meta">
+                        <span class="modality-duration">60 Minutes+</span>
+                        <span class="modality-divider">/</span>
+                        <span class="modality-price">Starting at $150</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reiki -->
+            <div class="modality-card" id="reiki">
+                <div class="modality-img">
+                    <img src="Screenshot_20241021_170817_Drive.jpg" alt="Nick performing Reiki energy healing" loading="lazy">
+                    <div class="modality-img-overlay"></div>
+                </div>
+                <div class="modality-content">
+                    <div class="modality-number">03</div>
+                    <h3 class="modality-title">Reiki Master</h3>
+                    <p class="modality-subtitle">Energy Alignment &middot; Shamanic Healing</p>
+                    <p class="modality-desc">Beginning to practice Reiki in 2012, and graduating to Reiki Master in 2015, I have learned from time and experience the valuable nature of this modality. When the energy systems of the body are out of alignment, the entire system can be faulty.</p>
+                    <p class="modality-desc">Clients have shared over and over again the potency of this technique. Healing through these modalities penetrates to the karmic level, impacting the client's life overall for their highest good.</p>
+                    <div class="modality-meta">
+                        <span class="modality-duration">90 Minutes</span>
+                        <span class="modality-divider">/</span>
+                        <span class="modality-price">$222</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sound Healing -->
+    <section class="section section-sound" id="sound">
+        <div class="sound-bg">
+            <img src="Screenshot_20240616_221933_Gallery.jpg" alt="Sound healing ceremony with singing bowls" loading="lazy">
+            <div class="sound-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="sound-content">
+                <span class="section-tag section-tag-light">Sound Therapy</span>
+                <h2 class="section-title section-title-light">The Ancient<br>Science of Vibration</h2>
+                <p class="sound-body">Long have I been interested in sound healing modalities, and have had the privilege to learn from masters of this craft both in the US and in Nepal. In February 2019 I had the honor of learning from my teacher Anup Panthi in a 7-day course in Pokhara, Nepal&mdash;studying Nada Yoga, the yoga of acoustics.</p>
+                <div class="sound-offerings">
+                    <div class="sound-offering">
+                        <div class="sound-icon">
+                            <svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="15" fill="none" stroke="rgba(220,180,50,0.6)" stroke-width="1"/><circle cx="20" cy="20" r="8" fill="none" stroke="rgba(220,180,50,0.4)" stroke-width="0.5"/><circle cx="20" cy="20" r="3" fill="rgba(220,180,50,0.5)"/></svg>
+                        </div>
+                        <h4>Sound Baths</h4>
+                        <p>Group immersive healing experiences with singing bowls, creating waves of resonance that wash through the entire space.</p>
+                    </div>
+                    <div class="sound-offering">
+                        <div class="sound-icon">
+                            <svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="15" fill="none" stroke="rgba(220,180,50,0.6)" stroke-width="1"/><path d="M14,20 Q17,10 20,20 Q23,30 26,20" fill="none" stroke="rgba(220,180,50,0.5)" stroke-width="1"/></svg>
+                        </div>
+                        <h4>Sound Therapy</h4>
+                        <p>The ancient science of vibration where singing bowls are placed on the actual body. The water in our blood is vibrated, and stagnation and blockages are removed.</p>
+                    </div>
+                    <div class="sound-offering">
+                        <div class="sound-icon">
+                            <svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="15" fill="none" stroke="rgba(220,180,50,0.6)" stroke-width="1"/><circle cx="20" cy="15" r="4" fill="none" stroke="rgba(220,180,50,0.5)" stroke-width="0.5"/><circle cx="15" cy="23" r="4" fill="none" stroke="rgba(220,180,50,0.5)" stroke-width="0.5"/><circle cx="25" cy="23" r="4" fill="none" stroke="rgba(220,180,50,0.5)" stroke-width="0.5"/></svg>
+                        </div>
+                        <h4>Group Healing</h4>
+                        <p>Collective sound healing ceremonies where the shared experience amplifies the transformative power of sacred acoustics.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Floating sound wave lines -->
+        <div class="sound-waves">
+            <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
+                <path d="M0,50 Q150,10 300,50 T600,50 T900,50 T1200,50" fill="none" stroke="rgba(220,180,50,0.1)" stroke-width="1" class="wave wave-1"/>
+                <path d="M0,50 Q150,90 300,50 T600,50 T900,50 T1200,50" fill="none" stroke="rgba(220,180,50,0.08)" stroke-width="1" class="wave wave-2"/>
+                <path d="M0,50 Q150,20 300,50 T600,50 T900,50 T1200,50" fill="none" stroke="rgba(100,180,220,0.06)" stroke-width="1" class="wave wave-3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section-pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Sessions & Pricing</span>
+                <h2 class="section-title">Begin Your<br>Transformation</h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-card-mandala">
+                        <svg viewBox="0 0 120 120"><g transform="translate(60,60)"><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(40,100,50,0.3)"/><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(40,100,50,0.3)" transform="rotate(72)"/><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(40,100,50,0.3)" transform="rotate(144)"/><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(40,100,50,0.3)" transform="rotate(216)"/><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(40,100,50,0.3)" transform="rotate(288)"/><circle cx="0" cy="0" r="12" fill="rgba(220,180,50,0.1)" stroke="rgba(220,180,50,0.3)" stroke-width="0.5"/></g></svg>
+                    </div>
+                    <h3>Shiatsu Shin Tai</h3>
+                    <p class="pricing-type">Corrective Bodywork</p>
+                    <div class="pricing-amount">
+                        <span class="pricing-dollar">$</span>
+                        <span class="pricing-num">200</span>
+                    </div>
+                    <p class="pricing-duration">75 minute session</p>
+                    <ul class="pricing-features">
+                        <li>Through-the-clothing modality</li>
+                        <li>Spinal fascia correction</li>
+                        <li>Pelvic alignment</li>
+                        <li>Psoas release &amp; intestinal massage</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full">Book This Session</a>
+                </div>
+                <div class="pricing-card pricing-card-featured">
+                    <div class="pricing-badge">Most Requested</div>
+                    <div class="pricing-card-mandala">
+                        <svg viewBox="0 0 120 120"><g transform="translate(60,60)"><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(220,180,50,0.3)"/><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(220,180,50,0.3)" transform="rotate(60)"/><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(220,180,50,0.3)" transform="rotate(120)"/><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(220,180,50,0.3)" transform="rotate(180)"/><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(220,180,50,0.3)" transform="rotate(240)"/><polygon points="0,-50 8,-20 0,-28 -8,-20" fill="rgba(220,180,50,0.3)" transform="rotate(300)"/><circle cx="0" cy="0" r="12" fill="rgba(220,180,50,0.15)" stroke="rgba(220,180,50,0.4)" stroke-width="0.5"/></g></svg>
+                    </div>
+                    <h3>Massage</h3>
+                    <p class="pricing-type">Relaxation &middot; Deep Tissue &middot; Therapeutic</p>
+                    <div class="pricing-amount">
+                        <span class="pricing-dollar">$</span>
+                        <span class="pricing-num">150</span>
+                        <span class="pricing-per">/hr</span>
+                    </div>
+                    <p class="pricing-duration">Starting rate</p>
+                    <ul class="pricing-features">
+                        <li>Intuitively tailored approach</li>
+                        <li>Relaxation &amp; deep tissue blend</li>
+                        <li>Therapeutic pain relief</li>
+                        <li>Renewal, soothing &amp; recalibration</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-gold btn-full">Book This Session</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-card-mandala">
+                        <svg viewBox="0 0 120 120"><g transform="translate(60,60)"><circle cx="0" cy="0" r="45" fill="none" stroke="rgba(100,180,220,0.2)" stroke-width="0.5"/><polygon points="0,-40 35,20 -35,20" fill="none" stroke="rgba(220,180,50,0.25)" stroke-width="0.5"/><polygon points="0,40 35,-20 -35,-20" fill="none" stroke="rgba(220,180,50,0.25)" stroke-width="0.5"/><circle cx="0" cy="0" r="12" fill="rgba(100,180,220,0.08)" stroke="rgba(100,180,220,0.3)" stroke-width="0.5"/></g></svg>
+                    </div>
+                    <h3>Metaphysical</h3>
+                    <p class="pricing-type">Reiki &middot; Energy Healing &middot; Sound Therapy</p>
+                    <div class="pricing-amount">
+                        <span class="pricing-dollar">$</span>
+                        <span class="pricing-num">222</span>
+                    </div>
+                    <p class="pricing-duration">90 minute session</p>
+                    <ul class="pricing-features">
+                        <li>Reiki Master level energy work</li>
+                        <li>Shamanic energy healing</li>
+                        <li>Sound therapy with singing bowls</li>
+                        <li>Karmic level restoration</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full">Book This Session</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section-gallery" id="gallery">
+        <div class="gallery-strip">
+            <div class="gallery-track">
+                <div class="gallery-item"><img src="Screenshot_20240325_014122_Instagram-1.jpg" alt="Shiatsu bodywork session" loading="lazy"></div>
+                <div class="gallery-item"><img src="instasize_250516014206.jpg" alt="Therapeutic massage" loading="lazy"></div>
+                <div class="gallery-item"><img src="Screenshot_20240715_205203_Gallery.jpg" alt="Bodywork at an event" loading="lazy"></div>
+                <div class="gallery-item"><img src="Screenshot_20240325_014142_Instagram.jpg" alt="Healing session" loading="lazy"></div>
+                <div class="gallery-item"><img src="instasize_250519002704.jpg" alt="Treatment session" loading="lazy"></div>
+                <div class="gallery-item"><img src="Screenshot_20240325_014200_Instagram-1.jpg" alt="Nick performing bodywork" loading="lazy"></div>
+                <!-- Duplicate for seamless loop -->
+                <div class="gallery-item"><img src="Screenshot_20240325_014122_Instagram-1.jpg" alt="Shiatsu bodywork session" loading="lazy"></div>
+                <div class="gallery-item"><img src="instasize_250516014206.jpg" alt="Therapeutic massage" loading="lazy"></div>
+                <div class="gallery-item"><img src="Screenshot_20240715_205203_Gallery.jpg" alt="Bodywork at an event" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main">
+                        <img src="instasize_250516014206.jpg" alt="Nick Cicchella performing therapeutic bodywork" loading="lazy">
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="Screenshot_20240616_221933_Gallery.jpg" alt="Sound healing ceremony" loading="lazy">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-tag">About Nick</span>
+                    <h2 class="section-title">Nicholas Cicchella<br><span class="title-light">L.M.T. &middot; Reiki Master Teacher</span></h2>
+                    <p>A Licensed Massage Therapist (MA 100658) and Reiki Master Teacher, Nick brings over a decade of experience across multiple healing modalities. His journey has taken him from treatment rooms across the United States to studying Nada Yoga under master teacher Anup Panthi in the mountains of Pokhara, Nepal.</p>
+                    <p>Nick's practice is rooted in the belief that the body already knows how to heal&mdash;our work is to create the conditions for that healing to unfold. Through Shiatsu Shin Tai, therapeutic massage, Reiki, and Sound Therapy, he addresses the whole person: body, energy, and spirit.</p>
+                    <p>Whether at events, festivals, or in private sessions, Nick's intuitive approach and diverse training allow him to meet each client exactly where they are&mdash;and guide them toward profound, lasting transformation.</p>
+                    <div class="about-credentials">
+                        <div class="credential">
+                            <span class="credential-year">2012</span>
+                            <span class="credential-label">Began Reiki Practice</span>
+                        </div>
+                        <div class="credential">
+                            <span class="credential-year">2015</span>
+                            <span class="credential-label">Reiki Master Teacher</span>
+                        </div>
+                        <div class="credential">
+                            <span class="credential-year">2019</span>
+                            <span class="credential-label">Nada Yoga &middot; Nepal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-contact" id="contact">
+        <div class="contact-mandala-bg">
+            <svg viewBox="0 0 600 600" class="mandala-bg-svg">
+                <g transform="translate(300,300)">
+                    <circle cx="0" cy="0" r="250" fill="none" stroke="rgba(180,160,100,0.06)" stroke-width="0.5"/>
+                    <circle cx="0" cy="0" r="200" fill="none" stroke="rgba(180,160,100,0.05)" stroke-width="0.5"/>
+                    <circle cx="0" cy="0" r="150" fill="none" stroke="rgba(180,160,100,0.04)" stroke-width="0.5"/>
+                    <polygon points="0,-200 173,100 -173,100" fill="none" stroke="rgba(220,180,50,0.05)" stroke-width="0.5"/>
+                    <polygon points="0,200 173,-100 -173,-100" fill="none" stroke="rgba(220,180,50,0.05)" stroke-width="0.5"/>
+                </g>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="contact-inner">
+                <div class="contact-text">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Ready to Begin<br>Your Healing?</h2>
+                    <p>Every transformation starts with a single step. Reach out to schedule a session or to learn more about which modality is right for you.</p>
+                    <div class="contact-details">
+                        <a href="mailto:nick@transfigurativetherapies.com" class="contact-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,4 12,13 2,4"/></svg>
+                            nick@transfigurativetherapies.com
+                        </a>
+                        <a href="tel:+1234567890" class="contact-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            Call or Text
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <select name="service" required>
+                            <option value="" disabled selected>Select a Service</option>
+                            <option value="shiatsu">Shiatsu Shin Tai &mdash; $200 / 75 min</option>
+                            <option value="massage">Massage &mdash; Starting at $150/hr</option>
+                            <option value="metaphysical">Metaphysical Session &mdash; $222 / 90 min</option>
+                            <option value="sound-bath">Sound Bath (Group)</option>
+                            <option value="consultation">Free Consultation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Tell me about what you're experiencing, or any questions you have..." rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <span class="logo-text">Transfigurative</span>
+                    <span class="logo-sub">Therapies</span>
+                    <p class="footer-tagline">Bold change through gentle touch.</p>
+                </div>
+                <div class="footer-links-wrap">
+                    <div class="footer-col">
+                        <h4>Modalities</h4>
+                        <a href="#shiatsu">Shiatsu Shin Tai</a>
+                        <a href="#modalities">Massage</a>
+                        <a href="#reiki">Reiki</a>
+                        <a href="#sound">Sound Therapy</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="#contact">Book a Session</a>
+                        <a href="#about">About Nick</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Transfigurative Therapies by Nicholas Cicchella, L.M.T. &middot; MA 100658</p>
+            </div>
+        </div>
+        <div class="footer-mandala">
+            <svg viewBox="0 0 400 400" class="mandala-footer-svg">
+                <g transform="translate(200,200)">
+                    <circle cx="0" cy="0" r="150" fill="none" stroke="rgba(180,160,100,0.04)" stroke-width="0.5"/>
+                    <polygon points="0,-120 20,-50 0,-65 -20,-50" fill="rgba(40,100,50,0.04)"/>
+                    <polygon points="0,-120 20,-50 0,-65 -20,-50" fill="rgba(40,100,50,0.04)" transform="rotate(45)"/>
+                    <polygon points="0,-120 20,-50 0,-65 -20,-50" fill="rgba(40,100,50,0.04)" transform="rotate(90)"/>
+                    <polygon points="0,-120 20,-50 0,-65 -20,-50" fill="rgba(40,100,50,0.04)" transform="rotate(135)"/>
+                    <polygon points="0,-120 20,-50 0,-65 -20,-50" fill="rgba(40,100,50,0.04)" transform="rotate(180)"/>
+                    <polygon points="0,-120 20,-50 0,-65 -20,-50" fill="rgba(40,100,50,0.04)" transform="rotate(225)"/>
+                    <polygon points="0,-120 20,-50 0,-65 -20,-50" fill="rgba(40,100,50,0.04)" transform="rotate(270)"/>
+                    <polygon points="0,-120 20,-50 0,-65 -20,-50" fill="rgba(40,100,50,0.04)" transform="rotate(315)"/>
+                </g>
+            </svg>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
