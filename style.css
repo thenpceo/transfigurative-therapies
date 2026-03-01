@@ -354,7 +354,8 @@ a:hover {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
+    padding-left: clamp(3rem, 8vw, 10rem);
     position: relative;
     overflow: hidden;
 }
@@ -377,10 +378,10 @@ a:hover {
 .mandala-hero-wrap {
     position: absolute;
     top: 50%;
-    left: 50%;
+    left: 66%;
     transform: translate(-50%, -50%);
-    width: min(90vw, 700px);
-    height: min(90vw, 700px);
+    width: min(90vw, 850px);
+    height: min(90vw, 850px);
     opacity: 0;
     animation: mandala-reveal 2s var(--ease-out) 0.5s forwards;
 }
@@ -410,6 +411,11 @@ a:hover {
     transform-origin: 0 0;
 }
 
+.mandala-star-8 {
+    animation: spin-very-slow 120s linear infinite reverse;
+    transform-origin: 0 0;
+}
+
 @keyframes mandala-reveal {
     from { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
     to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
@@ -432,8 +438,8 @@ a:hover {
 .hero-content {
     position: relative;
     z-index: 2;
-    text-align: center;
-    max-width: 700px;
+    text-align: left;
+    max-width: 600px;
     padding: 0 2rem;
 }
 
@@ -495,7 +501,7 @@ a:hover {
     color: var(--text-dim);
     line-height: 1.8;
     max-width: 500px;
-    margin: 0 auto 2.5rem;
+    margin: 0 0 2.5rem;
     opacity: 0;
     animation: fade-up 1s var(--ease-out) 1.6s forwards;
 }
@@ -503,7 +509,7 @@ a:hover {
 .hero-actions {
     display: flex;
     gap: 1rem;
-    justify-content: center;
+    justify-content: flex-start;
     flex-wrap: wrap;
     opacity: 0;
     animation: fade-up 1s var(--ease-out) 1.9s forwards;
@@ -1383,6 +1389,27 @@ a:hover {
 
 /* ---- Responsive ---- */
 @media (max-width: 1024px) {
+    .hero {
+        justify-content: center;
+        padding-left: 0;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-sub {
+        margin: 0 auto 2.5rem;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .mandala-hero-wrap {
+        left: 50%;
+    }
+
     .philosophy-grid,
     .about-grid {
         grid-template-columns: 1fr;
